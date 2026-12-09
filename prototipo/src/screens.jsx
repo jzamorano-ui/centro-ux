@@ -58,7 +58,9 @@ export function Inicio({ scope, setScope, onBuscar }) {
             <NeoTextField aria-label="Buscar en el Centro de UX Research" iconLeft="system-search" type="search"
               autoComplete="off" placeholder="Busca investigaciones, insights, personas, journeys, servicios…"
               value={q} onChange={(e) => setQ(e.target.value)} sx={{ flex: '1 1 0', minWidth: 0 }} />
-            <NeoButton type="submit" family="brand" variant="primary" size="large" label={<Tx>Buscar</Tx>} />
+            {/* system/secondary/medium: brand es solo para hero, landing y campañas, no para formularios, y la
+                primaria de la pantalla ya es «Agregar investigación» (reglas de button en Neo) */}
+            <NeoButton type="submit" variant="secondary" size="medium" label={<Tx>Buscar</Tx>} />
           </Box>
         </Box>
       </Pila>
