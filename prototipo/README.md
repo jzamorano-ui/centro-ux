@@ -63,12 +63,13 @@ vista previa de journeys, ilustración de personas, ancho mínimo de 1280). No s
 
 ## Escala tipográfica
 
-Cinco peldaños, igual en Figma y en código, todos estilos de Neo: **24 · 20 · 16 · 14 · 12** (razón ≈ 1,2).
+Igual en Figma y en código, todos estilos de Neo: **24 · 20 · 18 · 16 · 14 · 12**.
 
 | rol | estilo |
 |---|---|
 | título de página (h1) | Title/lg-Bold 24/32 |
-| encabezado de sección o panel, pregunta del hero, cifra de KPI | Title/md-Bold 20/28 |
+| encabezado de sección, pregunta del hero, cifra de KPI | Title/md-Bold 20/28 |
+| encabezado de panel («Investigaciones recientes», «Insights destacados») | Title/sm-Bold 18/26 |
 | título de tarjeta, fila o paso | Body/lg-Bold 16/24 |
 | cuerpo | Body/lg-Regular 16 · Body/md-Regular 14 |
 | etiquetas, conteos, encabezados y celdas de tabla | Body/md-Medium 14 |

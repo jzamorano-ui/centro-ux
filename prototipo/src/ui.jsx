@@ -73,16 +73,17 @@ export const hoverTarjeta = {
 /* ---------- texto ----------
    Todo texto pasa por una variante tipográfica de Neo (nunca fontSize/fontWeight/lineHeight sueltos).
    Roles de título: cambiar la escala de la app es cambiar esta tabla.
-   Escala acordada el 2026-12-09 (igual en Figma): 24 · 20 · 16 · 14 · 12, razón ≈ 1,2 entre peldaños.
+   Escala acordada el 2026-12-09 (igual en Figma): 24 · 20 · 18 · 16 · 14 · 12.
    - h1 en 24: las migas y la barra lateral ya orientan; 32 saltaba directo a 16 en los listados.
-   - Todo encabezado de sección o panel en 20 (el 18 de los paneles se leía como error, no como otro nivel).
-   - Cifras de KPI en 20: en 24 empataban con el h1 y le ganaban a su propia sección.
+   - Encabezados de sección, pregunta del hero y cifras de KPI en 20. En 24, las cifras empataban con el h1.
+   - Encabezados de panel («Investigaciones recientes», «Insights destacados») en 18: en 20 pesaban
+     demasiado dentro de su franja (decisión de la usuaria).
    - Títulos de tarjeta, fila y paso: bodyLgBold 16 · cuerpo 16/14 · secundario 14 · caption 12. */
 export const TITULO = {
   pagina: 'titleLgBold',     // h1 · 24/32
   hero: 'titleMdBold',       // «¿Qué quieres encontrar hoy?» · 20/28
   seccion: 'titleMdBold',    // h2 de sección · 20/28
-  panel: 'titleMdBold',      // h2 de panel · 20/28 (antes 18)
+  panel: 'titleSmBold',      // h2 de panel · 18/26
   cifra: 'titleMdBold',      // valores de KPI · 20/28
 };
 const COLOR = { def: v('text--base--default'), sec: v('text--base--secondary'), brand: v('text--base--brand') };
