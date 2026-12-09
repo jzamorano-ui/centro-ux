@@ -87,6 +87,10 @@ Ningún texto lleva `fontSize`, `fontWeight` ni `lineHeight` sueltos.
   - Filas de tabla: fondo `fill/tertiary/hover`; presionada, `fill/tertiary/active`.
   - Tarjetas enteras clicables: suben a `elevation/sm`.
   - Lo estático, y las filas de «Investigaciones recientes», no tiene hover.
+- **Botones:** una acción primaria por contenedor; la barra superior no cuenta (criterio de Atlassian).
+  Por eso «Buscar» del inicio es system/primary/medium aunque la barra superior tenga «Agregar
+  investigación». Brand no se usa: Neo lo reserva para hero, landing y campañas, no para formularios. El
+  secundario no sirve sobre el gris del bloque de búsqueda: su relleno da 1,14:1.
 - **Snackbar:** abajo a la derecha; se cierra solo a los 5 s.
 - **Perfil de la barra lateral:** solo se muestra. No lleva menú ni chevron.
 

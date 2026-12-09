@@ -58,9 +58,10 @@ export function Inicio({ scope, setScope, onBuscar }) {
             <NeoTextField aria-label="Buscar en el Centro de UX Research" iconLeft="system-search" type="search"
               autoComplete="off" placeholder="Busca investigaciones, insights, personas, journeys, servicios…"
               value={q} onChange={(e) => setQ(e.target.value)} sx={{ flex: '1 1 0', minWidth: 0 }} />
-            {/* system/secondary/medium: brand es solo para hero, landing y campañas, no para formularios, y la
-                primaria de la pantalla ya es «Agregar investigación» (reglas de button en Neo) */}
-            <NeoButton type="submit" variant="secondary" size="medium" label={<Tx>Buscar</Tx>} />
+            {/* system/primary/medium. Brand es solo para hero, landing y campañas, no para formularios.
+                Primaria: una por contenedor, sin contar la barra superior (criterio de Atlassian; decisión del
+                2026-12-09). El secundario sobre el gris del bloque se perdía (relleno 1,14:1). */}
+            <NeoButton type="submit" variant="primary" size="medium" label={<Tx>Buscar</Tx>} />
           </Box>
         </Box>
       </Pila>
