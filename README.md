@@ -1,4 +1,12 @@
-# Centro UX Research — Isapre Esencial
+# Centro UX Research — Isapre Esencial · POC
+
+> **Esto es una POC (prueba de concepto), no un producto.** El prototipo navegable sirve para validar el
+> flujo y las pantallas del Centro de UX Research con el design system Neo. No guarda datos, no se conecta a
+> ningún sistema y sus contenidos son de ejemplo. Los destinos que aún no tienen diseño muestran una pantalla
+> «aún no está diseñada».
+>
+> **Ver la POC:** https://jzamorano-ui.github.io/centro-ux/ · solo desktop, de 1280 a 1920 px.
+> Código y detalles en [`prototipo/`](prototipo/).
 
 Proyecto interno del equipo UX para centralizar el conocimiento sobre nuestros usuarios y ponerlo al servicio de las decisiones de producto y negocio.
 

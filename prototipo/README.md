@@ -1,4 +1,8 @@
-# Centro de UX Research · prototipo navegable
+# Centro de UX Research · POC navegable
+
+> **POC (prueba de concepto).** No es código de producción: no guarda datos ni se conecta a ningún sistema.
+> Sirve para validar el flujo y las pantallas con el design system Neo.
+> Verla en línea: https://jzamorano-ui.github.io/centro-ux/
 
 Las 6 pantallas de Figma (archivo «Centro UX Research Esencial», sección `210:21056`) armadas en React
 sobre el **theme Neo MUI** (`@neo-design/mui` 2.1.1). Solo desktop: de 1280 a 1920 px, con 1440 como
